@@ -1,0 +1,19 @@
+[project]
+name = "combine-dashcam-cameras"
+version = "0.1.0"
+description = "Combine separate dashcam camera folders into VIOFO-style outputs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Johan Thoren" }
+]
+
+[project.scripts]
+combine-dashcam-cameras = "combine_dashcam_cameras:cli"
+
+[tool.setuptools]
+py-modules = ["combine_dashcam_cameras"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
