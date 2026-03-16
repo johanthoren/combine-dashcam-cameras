@@ -1,6 +1,8 @@
 # combine-dashcam-cameras
 
-Combine separate dashcam camera folders into VIOFO-style `F`, `T`, `I`, and `R` output files that tools like Dashcam Export can ingest.
+Combine separate dashcam camera folders into VIOFO-style `F`, `T`, `I`, and `R` output files that tools like [Dashcam Export](https://dashcamexport.com) can ingest.
+
+If you have not seen it before, Dashcam Export is here: https://dashcamexport.com
 
 This is useful when you have independent cameras rather than a native multi-camera set, such as two separate VIOFO VS1 units mounted front and rear.
 
